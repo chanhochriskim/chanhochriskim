@@ -1,4 +1,4 @@
-<h1 align="center">Howdy, I am Chris! 🤠</h1>
+<h1 align="center">Hello, I am Chris!</h1>
 
 <p align="center">
   Software Engineer Intern @ Adobe, KPMG
